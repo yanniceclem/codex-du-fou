@@ -1,0 +1,31 @@
+{
+  "name": "codex-du-fou",
+  "version": "1.0.0",
+  "description": "projet de site web qui regroupe des avis sur des œuvres.",
+  "main": "index.js",
+  "scripts": {
+  "start": "node server/app.js",
+  "dev": "nodemon server/app.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yanniceclem/codex-du-fou.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yanniceclem/codex-du-fou/issues"
+  },
+  "homepage": "https://github.com/yanniceclem/codex-du-fou#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pg": "^8.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
